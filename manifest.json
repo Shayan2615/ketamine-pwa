@@ -1,0 +1,17 @@
+{
+  "name": "Ketamine",
+  "short_name": "Ketamine",
+  "description": "Ketamine Medical Journal & Clinical Research",
+  "start_url": "https://ketamineteam.blogspot.com/",
+  "id": "https://ketamineteam.blogspot.com/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui", "window-controls-overlay"],
+  "orientation": "portrait",
+  "background_color": "#0f766e",
+  "theme_color": "#0f766e",
+  "icons": [
+    { "src": "https://Shayan2615.github.io/ketamine-pwa/icon192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "https://Shayan2615.github.io/ketamine-pwa/icon512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
